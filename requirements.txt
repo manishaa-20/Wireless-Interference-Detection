@@ -1,1 +1,5 @@
-streamlit>=1.32,<2.0\nnumpy>=1.24\npandas>=2.0\nmatplotlib>=3.7\n
+
+streamlit
+numpy
+pandas
+matplotlib
